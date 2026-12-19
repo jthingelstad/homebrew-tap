@@ -3,21 +3,13 @@ class Mb < Formula
 
   desc "Micro.blog command-line client and MCP server for agents"
   homepage "https://github.com/jthingelstad/mb"
-  url "https://github.com/jthingelstad/mb/archive/refs/tags/v2.2.1.tar.gz"
-  sha256 "1640f07cccc1e32826a0c9adca4d096e5d5792758cef13d8eadf532ce2f6751b"
+  url "https://github.com/jthingelstad/mb/archive/refs/tags/v2.3.0.tar.gz"
+  sha256 "6940159a8f3c3778d6e57b7d0a535a224813e4149ad241cb4bbdbe74672e4c8f"
   license "MIT"
 
   livecheck do
     url :stable
     strategy :github_latest
-  end
-
-  bottle do
-    root_url "https://github.com/jthingelstad/homebrew-tap/releases/download/mb-2.2.1"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "a3576c461dd49ddc7b2598b018b8ae326a0b55476efe93952c0ca8e8af128b89"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "b6d058c2cd81acab75a85666033bfee0541b85d66571f05da58bd08b26053123"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "0cacac1d9187f5b1c5bda766dcd9952e22bdf2e80e39cc6dc0bca36e6cb53704"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "6de8252f283a13b84cf70ad1f1a36654a2d87833eac1cc210e1fc81ef7464eb9"
   end
 
   depends_on "certifi" => :no_linkage
@@ -110,8 +102,8 @@ class Mb < Formula
   end
 
   resource "opentelemetry-api" do
-    url "https://files.pythonhosted.org/packages/1f/dc/e12c1fe1ed8a7b7149777127b1a0e12ce5bd5a81d97408bedc2128c260f5/opentelemetry_api-1.45.0.tar.gz"
-    sha256 "711ede81773c8025c2c03dac0450bc89f3d30aea6eabcc815c570d4e35a963f7"
+    url "https://files.pythonhosted.org/packages/19/14/cf3a6b6448849656e1e5f4e2101f3988dc6789724050096aba1bc5ccf592/opentelemetry_api-1.45.2.tar.gz"
+    sha256 "d7b0008e21e5fd61cbe7a7f34ca3b6905a78ab677d9bc395e299359c75cda6b4"
   end
 
   resource "pygments" do
