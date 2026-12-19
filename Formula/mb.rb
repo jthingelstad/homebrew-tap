@@ -12,6 +12,14 @@ class Mb < Formula
     strategy :github_latest
   end
 
+  bottle do
+    root_url "https://github.com/jthingelstad/homebrew-tap/releases/download/mb-2.3.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "f05e8cd8f55845d890341531c97a1fd2e1aa573cea87e10f920c10e3f4a77028"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "a4c2ea5dc1aeae2c012abc98ac72759a636ad90a0999f5418f4187118cd806cd"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "b799fc312f4ddff14d12a2c06a517973c5a4df33c806a284f53cb7d76035fbc7"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "ceb934cd0b89b64753692e53448792ec0c7a07f2762a1d73446ec5a84ef9aff3"
+  end
+
   depends_on "certifi" => :no_linkage
   depends_on "cryptography" => :no_linkage
   depends_on "pydantic" => :no_linkage
