@@ -3,21 +3,13 @@ class Mb < Formula
 
   desc "Micro.blog command-line client and MCP server for agents"
   homepage "https://github.com/jthingelstad/mb"
-  url "https://github.com/jthingelstad/mb/archive/refs/tags/v2.4.0.tar.gz"
-  sha256 "5c2892c767b0101b27fac90a002e8727134d6fdca3e9e87cb8e1cea13dc16f76"
+  url "https://github.com/jthingelstad/mb/archive/refs/tags/v2.4.1.tar.gz"
+  sha256 "78dd3cbb078e0595afdff238e7599b8fefa76986f6d9e0d5730453122f05ea73"
   license "MIT"
 
   livecheck do
     url :stable
     strategy :github_latest
-  end
-
-  bottle do
-    root_url "https://github.com/jthingelstad/homebrew-tap/releases/download/mb-2.4.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "de0071dad38255f8f694f37ed92f91809261c887d97110e80cd90904f5a407b4"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "6b3a0df6bb06a0887eebe442d6dd412f7894814efdac6da2728b911deeca15be"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "284c7cb52d486f5233581690f195c3fc4190945136e8e0c96519bd4deecdff28"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "78e98475ac8a4f1aac0c635984cab5488630bc3e3e51b997456e7564b04c30e9"
   end
 
   depends_on "certifi" => :no_linkage
